@@ -1,0 +1,283 @@
+# TRUSTGUARD AI – AI USAGE LOG
+## Deception Challenge | Klymb Hackathon
+
+**Project:** TrustGuard AI  
+**Challenge:** Deception Challenge  
+**Repository:** https://github.com/qamruzzamamiyan/TrustGuard-AI
+
+---
+
+## 1. Purpose of AI Usage
+
+AI tools were used as development assistants throughout the project to support architecture planning, code development, debugging, documentation, testing, and integration.
+
+The objective was to build TrustGuard AI, an intelligent verification platform that analyses customer claims against available policy documents, transaction records, and exception registers.
+
+AI assistance was used to accelerate development while the team reviewed, adapted, integrated, and tested the resulting implementation.
+
+## 2. Project Architecture and Planning
+
+**Prompt:**
+
+"Act as a senior software architect and help us design TrustGuard AI, an AI-powered deception and claim verification platform.
+
+Our system should analyse customer claims by comparing customer messages with official policy documents, transaction records, and exception registers.
+
+Design a modular architecture with three major components:
+
+1. Next.js and React frontend.
+2. Python FastAPI backend.
+3. Independent AI decision engine.
+
+Explain the complete data flow between these components, define their responsibilities, suggest appropriate technologies, and establish a scalable architecture suitable for a hackathon prototype."
+
+**AI assistance:**
+- Architecture planning.
+- Technology selection.
+- Component separation.
+- API communication design.
+
+## 3. Frontend Development Assistance
+
+**Prompt:**
+
+"Help develop a modern, responsive and professional interface for TrustGuard AI using Next.js and React.
+
+The platform should include:
+
+- Dashboard and analytics.
+- Customer case submission.
+- Policy document uploads.
+- Transaction record uploads.
+- Exception register uploads.
+- AI analysis results.
+- Evidence and inconsistency reports.
+- Case history.
+- Individual case reports.
+
+Use reusable components, clean layouts, proper form validation, and an API integration layer.
+
+Keep the frontend modular and compatible with a separately developed FastAPI backend."
+
+**AI assistance:**
+- Component architecture.
+- UI implementation support.
+- Form validation.
+- Frontend API integration.
+
+## 4. Backend Development Assistance
+
+**Prompt:**
+
+"Act as a senior Python backend engineer.
+
+Develop a complete modular backend for TrustGuard AI using Python and FastAPI.
+
+The backend must:
+
+1. Accept customer case submissions.
+2. Handle multipart file uploads.
+3. Validate PDF, TXT, and JSON documents.
+4. Extract text from supported documents.
+5. Store cases, documents, and analysis reports using SQLAlchemy.
+6. Provide REST API endpoints for case analysis, case history, report retrieval, and health checks.
+7. Integrate with an independently developed AI engine through HTTPX.
+8. Validate AI responses using Pydantic.
+9. Handle errors, timeouts, invalid files, and unavailable AI services.
+10. Preserve compatibility with the existing Next.js frontend.
+
+Use clean architecture with separate routes, schemas, models, services, and utilities.
+
+Do not generate fake analysis results or claim that the external AI engine is connected unless actual integration has been completed."
+
+**AI assistance:**
+- FastAPI implementation.
+- Database architecture.
+- API development.
+- Document processing.
+- AI integration adapter.
+- Error handling.
+
+## 5. AI Engine Development Assistance
+
+**Prompt:**
+
+"Help design an AI-powered decision engine for TrustGuard AI.
+
+The engine should analyse customer claims against available official records.
+
+It should:
+
+- Extract and understand customer claims.
+- Analyse policy documents.
+- Examine transaction records.
+- Check exception register information.
+- Identify missing information.
+- Detect contradictions between claims and official evidence.
+- Identify supported and unsupported claims.
+- Generate explainable decisions.
+- Provide evidence references.
+- Recommend human review when required.
+
+Use evidence-based reasoning. Never automatically classify an unsupported claim as false.
+
+Return structured JSON containing:
+
+- decision
+- reasonCode
+- explanation
+- confidence, when genuinely available
+- evidence
+- missingFields
+- inconsistencies
+- verifiedFacts
+- customerClaims
+- humanReview
+- stages
+
+Keep the AI engine modular and expose an API interface that can communicate with the FastAPI backend."
+
+**AI assistance:**
+- AI architecture planning.
+- Decision-output design.
+- Structured response design.
+- Evidence verification workflow.
+
+## 6. Backend and AI Engine Integration
+
+**Prompt:**
+
+"Integrate the TrustGuard AI FastAPI backend with an independently developed AI engine.
+
+Create a modular HTTPX-based client that sends customer case information and extracted document content to the AI engine.
+
+Ensure that:
+
+- Request and response schemas are validated.
+- Evidence IDs remain consistent.
+- Invalid AI responses are rejected.
+- Connection failures are handled.
+- Timeouts are handled.
+- AI service errors are returned correctly.
+- No fabricated analysis is stored as a genuine result.
+
+Keep the integration configurable through environment variables and document the API contract."
+
+**AI assistance:**
+- Integration architecture.
+- HTTP communication.
+- Request/response validation.
+- Error handling.
+
+## 7. Testing and Debugging
+
+**Prompt:**
+
+"Review the complete TrustGuard AI codebase and identify implementation errors, missing functionality, integration problems, and security weaknesses.
+
+Create automated tests for:
+
+- API health.
+- Case submission.
+- Document uploads.
+- Invalid input.
+- Database operations.
+- Report retrieval.
+- AI service failures.
+- Timeout handling.
+- Invalid AI responses.
+- Frontend API compatibility.
+
+Run the tests, investigate failures, and make targeted corrections without unnecessarily rewriting working modules.
+
+Clearly distinguish tested features from untested functionality."
+
+**AI assistance:**
+- Automated test generation.
+- Debugging.
+- API validation.
+- Integration verification.
+
+## 8. Security and Reliability
+
+**Prompt:**
+
+"Perform a security and reliability review of TrustGuard AI.
+
+Review:
+
+- File upload validation.
+- File size restrictions.
+- Safe file storage.
+- Environment variables and API secrets.
+- CORS configuration.
+- API error handling.
+- Sensitive customer information.
+- AI service communication.
+- Database access.
+- Deployment configuration.
+
+Recommend practical improvements suitable for a hackathon prototype and clearly identify any production security requirements that remain incomplete."
+
+**AI assistance:**
+- Security review.
+- Error handling recommendations.
+- Data protection.
+- Deployment preparation.
+
+## 9. Documentation and Deployment
+
+**Prompt:**
+
+"Prepare clear technical documentation for TrustGuard AI.
+
+Explain:
+
+- Project overview.
+- System architecture.
+- Folder structure.
+- Technology stack.
+- Backend installation.
+- Environment configuration.
+- Database setup.
+- API endpoints.
+- AI engine integration.
+- Frontend connection.
+- Testing instructions.
+- Deployment process.
+
+Write documentation that allows another developer to understand, run, test, and extend the project."
+
+**AI assistance:**
+- README preparation.
+- API documentation.
+- Setup instructions.
+- Deployment guidance.
+
+---
+
+## 10. Human Review and AI Transparency
+
+AI-generated suggestions and code were reviewed by the development team before being incorporated into the project.
+
+The team remains responsible for:
+- Reviewing generated code.
+- Testing application functionality.
+- Verifying API compatibility.
+- Validating AI outputs.
+- Identifying incorrect or unsupported results.
+- Maintaining the final implementation.
+
+AI-generated verification results are not treated as guaranteed truth. Evidence availability, limitations, and human review requirements are considered in the system.
+
+## 11. Important Disclosure
+
+This document records the AI-assisted development activities and prompt categories used in building TrustGuard AI.
+
+AI tools served as development assistants rather than independent project owners.
+
+The final implementation, testing, integration, and project decisions remain the responsibility of the development team.
+
+**Project:** TrustGuard AI  
+**Challenge:** Deception Challenge  
+**GitHub:** https://github.com/qamruzzamamiyan/TrustGuard-AI  
